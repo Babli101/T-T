@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Atlas</title>
+
+    <!-- Tailwind CDN -->
+</head>
+
+<body class="antialiased text-slate-800 bg-white">
+
+    <!-- Header -->
+    <header class="fixed inset-x-0 top-0 z-30 bg-white">
+        <div class="max-w-6xl mx-auto flex items-center justify-between p-4">
+            <div class="flex items-center space-x-3">
+                <img src="img/logo.png" alt="Atlas Logo" class="h-10 w-auto">
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:+919540595595"
+                    class="hidden sm:inline-flex items-center gap-2 px-4 py-2 border rounded-full text-sm">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 5h2l2 5-2 2 3 3 2-2 5 2v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5z" />
+                    </svg>
+                    +91-9540595595
+                </a>
+                <button class="sm:hidden p-2 border rounded-md" aria-label="menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero: fullscreen video background -->
+    <section class="relative h-screen mt-[55px] min-h-[640px]">
+        <!-- Video -->
+        <video id="heroVideo" class="absolute inset-0 w-full h-full object-cover hero-video" autoplay muted loop
+            playsinline>
+            <source src="img/Atlas-New-AV-low.mp4" type="video/mp4">
+        </video>
+
+        <!-- Speaker Button -->
+        <button id="soundToggle" class="absolute top-6 right-4 bg-black/50 text-white p-3 rounded-full backdrop-blur-md
+                 hover:bg-black/70 transition">
+            🔇
+        </button>
+    </section>
+
+    <!-- Vision / Intro section -->
+    <section id="vision" class="py-20">
+        <div class="max-w-4xl mx-auto px-6 flex flex-col items-center gap-6">
+
+            <h2 class="text-3xl font-bold text-center uppercase">
+                EVERY CITY HAS ITS LANDMARKS
+            </h2>
+
+            <img src="img/logo-1.png" class="h-40 mx-auto" alt="Logo">
+
+            <h2 class="text-3xl font-bold text-center uppercase">
+                IS DESIGNED TO BE ONE.
+            </h2>
+
+        </div>
+    </section>
+
+
+    <!-- Amenities grid -->
+    <section id="amenities" class="py-12 bg-slate-50">
+        <img src="img/reveal-image-1.png" alt="">
+    </section>
+
+    <section class="py-12">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h5 class="text-xl text-slate-500">A vision of timeless beauty rising in Raj</h5>
+            <h5 class="text-xl text-slate-500">Nagar Extension, where Victorian grace and</h5>
+            <h5 class="text-xl text-slate-500">Tudor charm come together to shape a landmark</h5>
+
+
+            <h1 class="text-4xl text-center text-blue-600 mt-20 tracking-wider">NOT JUST TO BE SEEN,</h1>
+            <h1 class="text-4xl text-center text-blue-600 mt-4 font-extrabold tracking-wider">BUT TO BE EXPERIENCED.
+            </h1>
+
+
+            <p class="mt-20 text-center text-slate-600 leading-relaxed text-base md:text-lg">
+                ATLAS isn’t simply about walls and towers. It’s about creating a life that feels slower, lighter, and
+                more
+                complete. A place where elegance meets ease and where every detail whispers of class, comfort, and
+                belonging.
+                In the midst of the city’s rush, ATLAS stands still –
+            </p>
+
+
+            <p class="mt-2 text-center">
+                <span class="highlight text-2xl font-bold">serene, stately, and unforgettable.</span>
+            </p>
+        </div>
+    </section>
+
+    <section class="py-12 bg-[#f8f6f3]">
+        <!-- Logo -->
+        <img src="img/mnemonic-150x150.png" alt="ATLAS logo" class="mnemonic mt-20 h-24 mx-auto" />
+
+        <div class="flex items-end gap-10 px-10 mt-20">
+            <!-- LEFT: Big Life -->
+            <h1 class="text-[320px] leading-none font-light text-blue-300">
+                Life
+            </h1>
+
+            <!-- RIGHT: AT ATLAS (now close to Life, not far right)-->
+            <span class="text-5xl tracking-wide text-black mb-10">
+                AT ATLAS
+            </span>
+        </div>
+    </section>
+
+
+    <section class="py-12 bg-[#f8f6f3]">
+
+        <!-- Logo -->
+        <img src="img/mnemonic-150x150.png" alt="ATLAS logo" class="mnemonic mt-20 h-24 mx-auto" />
+
+        <div class="flex px-10 m-20 gap-7">
+
+            <!-- LEFT SIDE IMAGE -->
+            <div class="w-[78%]">
+                <img src="img/life-at-atlas_1-1.png" class="w-full h-[76vh] object-cover" alt="">
+            </div>
+
+            <!-- RIGHT SIDE TEXT (INLINE WITH IMAGE TOP) -->
+            <div class="w-[22%] flex items-start">
+                <p class="text-lg leading-relaxed text-slate-600">
+                    Life at ATLAS is where space, nature, and design come together
+                    to shape a lifestyle that feels rare and deeply personal to you.
+                    Every detail of the architecture is crafted to make your home
+                    a place you cherish as much as you live in.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="bg-[#f8f6f3] pt-10 pb-20 relative overflow-hidden">
+
+        <!-- BIG BACKGROUND HEADING -->
+        <h1 class="text-[300px] leading-none font-light text-blue-300 opacity-90 
+               absolute top-10 left-0 w-full text-center select-none">
+            Architectural
+        </h1>
+
+        <!-- SMALL TOP HEADING “THE” -->
+        <span class="absolute top-20 left-10 text-4xl tracking-wider">
+            THE
+        </span>
+
+        <!-- SMALL TOP HEADING “VISION” -->
+        <span class="absolute top-60 right-10 text-4xl tracking-wider">
+            VISION
+        </span>
+
+        <!-- CONTENT ROW -->
+        <div class="relative z-10 flex justify-between items-start px-10 mt-[290px]">
+
+            <!-- LEFT NARROW TEXT (like screenshot) -->
+            <div class="w-[22%] text-xl leading-relaxed">
+                <p>
+                    The architecture is rooted in balance. A form that respects
+                    tradition while holding hands with modernity. Graceful yet
+                    grounded, ATLAS rises as Raj Nagar Extension’s
+                    architectural landmark.
+                </p>
+            </div>
+
+            <!-- RIGHT LARGE IMAGE -->
+            <div class="w-[70%]">
+                <img src="img/arch-vision.png" class="w-full h-[78vh] object-cover" alt="Architectural Image">
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="relative w-full h-[330px] overflow-hidden">
+
+        <!-- BACKGROUND IMAGE -->
+        <img src="img/multipurpose-court-1.png" class="absolute inset-0 w-full h-full object-cover" alt="">
+
+        <!-- OVERLAY SHADOW (screenshot jaisa dark blue overlay feel) -->
+        <div class="absolute inset-0 bg-black/30"></div>
+
+        <!-- CONTENT (text + button) -->
+        <div class="absolute inset-0 flex items-center justify-between px-16">
+
+            <!-- LEFT BIG TEXT -->
+            <h2 class="text-white text-4xl font-light leading-snug tracking-wide">
+                EXPLORE A VISION <br>
+                CRAFTED IN GRANDEUR.
+            </h2>
+
+            <!-- RIGHT OUTLINED BUTTON -->
+            <a href="#" class="text-white text-lg tracking-wide font-light 
+                  border border-white px-10 py-4 rounded-[20px]
+                  hover:bg-white hover:text-black transition">
+                DOWNLOAD <br> OUR BROCHURE
+            </a>
+
+        </div>
+    </section>
+
+    <section class="bg-[#f8f6f3] pt-10 pb-20 relative overflow-hidden">
+
+        <!-- BIG BACKGROUND HEADING -->
+        <h1 class="text-[300px] leading-none font-light text-blue-300 opacity-90 
+               absolute top-10 left-0 w-full text-center select-none">
+            Architecture
+        </h1>
+
+        <!-- SMALL TOP HEADING “THE” -->
+        <span class="absolute top-20 left-10 text-4xl tracking-wider">
+            VICTORIAN
+        </span>
+
+        <!-- CONTENT ROW -->
+        <div class="relative z-10 flex justify-between items-start px-10 mt-[290px]">
+
+            <!-- LEFT NARROW TEXT (like screenshot) -->
+            <div class="w-[22%] text-xl leading-relaxed">
+                <p>
+                    At ATLAS, every curve, column, and cornice tells a story of timeless elegance, bringing the grace of
+                    a grand era into today’s everyday moments. This is architecture with presence; romantic yet
+                    structured, intricate yet enduring.
+                </p>
+            </div>
+
+            <!-- RIGHT LARGE IMAGE -->
+            <div class="w-[70%]">
+                <img src="img/vic-arch.png" class="w-full h-[78vh] object-cover" alt="Architectural Image">
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="bg-[#f8f6f3] pt-10 pb-20 relative overflow-hidden">
+
+        <!-- BIG BACKGROUND HEADING -->
+        <h1 class="text-[300px] leading-none font-light text-blue-300 opacity-90 
+               absolute top-10 left-0 w-full text-center select-none">
+            Forest
+        </h1>
+
+        <!-- SMALL TOP HEADING “THE” -->
+        <span class="absolute top-60 left-40 text-4xl tracking-wider">
+            MINI
+        </span>
+
+        <!-- CONTENT ROW -->
+        <div class="relative z-10 flex justify-between items-start px-10 mt-[300px]">
+
+            <!-- LEFT NARROW TEXT (like screenshot) -->
+            <div class="w-[22%] text-xl leading-relaxed">
+                <p>
+                    At ATLAS, every curve, column, and cornice tells a story of timeless elegance, bringing the grace of
+                    a grand era into today’s everyday moments. This is architecture with presence; romantic yet
+                    structured, intricate yet enduring.
+                </p>
+            </div>
+
+            <!-- RIGHT LARGE IMAGE -->
+            <div class="w-[70%]">
+                <img src="img/vic-arch.png" class="w-full h-[78vh] object-cover" alt="Architectural Image">
+            </div>
+
+        </div>
+
+    </section>
+    <section class="bg-[#f8f6f3] pt-10 pb-20 relative overflow-hidden">
+
+        <!-- BIG BACKGROUND HEADING -->
+        <h1 class="text-[300px] leading-none font-light text-blue-300 opacity-90 
+               absolute top-10 left-0 w-full text-center select-none">
+            Cloud
+        </h1>
+
+        <span class="absolute top-60 right-10 text-4xl tracking-wider">
+            POOL
+        </span>
+
+        <!-- CONTENT ROW -->
+        <div class="relative z-10 flex justify-between items-start px-10 mt-[290px]">
+
+            <div class="w-[70%]">
+                <img src="img/cloud-pool_1-1.png" class="w-full h-[78vh] object-cover" alt="Architectural Image">
+            </div>
+            <div class="w-[22%] text-xl leading-relaxed">
+                <p>
+                    At ATLAS, every curve, column, and cornice tells a story of timeless elegance, bringing the grace of
+                    a grand era into today’s everyday moments. This is architecture with presence; romantic yet
+                    structured, intricate yet enduring.
+                </p>
+            </div>
+        </div>
+
+    </section>
+    <section class="bg-[#f8f6f3] pt-10 pb-20 relative overflow-hidden">
+
+        <!-- BIG BACKGROUND HEADING -->
+        <h1 class="text-[300px] leading-none font-light text-blue-300 opacity-90 
+               absolute w-full left-60">
+            Hero
+        </h1>
+
+        <span class="absolute top-60 right-20 text-4xl tracking-wider">
+            NO - GROUND TRAFFIC
+        </span>
+
+        <!-- CONTENT ROW -->
+        <div class="relative z-10 flex justify-between items-start px-10 mt-[300px]">
+
+            <div class="w-[70%]">
+                <img src="img/cloud-pool_1-1.png" class="w-full h-[78vh] object-cover" alt="Architectural Image">
+            </div>
+            <div class="w-[22%] text-xl leading-relaxed">
+                <p>
+                    At ATLAS, life flows without interruption. With all vehicles thoughtfully diverted below ground, the
+                    entire surface is left open for people, not traffic. Imagine strolling across wide walkways,
+                    children running freely, and neighbours gathering without the hum of engines or the worry of
+                    speeding cars.
+                </p>
+            </div>
+        </div>
+
+    </section>
+    <section class="relative w-full h-[90vh] overflow-hidden" id="twCarousel">
+        <!-- Slide 1 -->
+        <div class="carousel-slide opacity-100 absolute inset-0 transition-opacity duration-700">
+            <img src="img/Entry-to-commercial-2048x1024.jpg" class="w-full h-full object-cover" />
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-slide opacity-0 absolute inset-0 transition-opacity duration-700">
+            <img src="img/life-at-atlas_1-1.png" class="w-full h-full object-cover" />
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-slide opacity-0 absolute inset-0 transition-opacity duration-700">
+            <img src="img/multipurpose-court-1.png" class="w-full h-full object-cover" />
+        </div>
+
+        <!-- DOTS -->
+        <div class="absolute bottom-5 w-full flex justify-center gap-3">
+            <button class="dot w-3 h-3 rounded-full bg-white opacity-50"></button>
+            <button class="dot w-3 h-3 rounded-full bg-white opacity-50"></button>
+            <button class="dot w-3 h-3 rounded-full bg-white opacity-50"></button>
+        </div>
+    </section>
+    <section class="mt-40">
+        <div class="relative w-full h-[330px] overflow-hidden">
+            <!-- BACKGROUND IMAGE -->
+            <img src="img/multipurpose-court-1.png" class="absolute inset-0 w-full h-full object-cover" alt="">
+
+            <!-- OVERLAY SHADOW (screenshot jaisa dark blue overlay feel) -->
+            <div class="absolute inset-0 bg-black/30"></div>
+
+            <!-- CONTENT (text + button) -->
+            <div class="absolute inset-0 flex items-center justify-between px-16">
+
+                <!-- LEFT BIG TEXT -->
+                <h2 class="text-white text-4xl font-light leading-snug tracking-wide">
+                    EXPLORE A VISION <br>
+                    CRAFTED IN GRANDEUR.
+                </h2>
+
+                <!-- RIGHT OUTLINED BUTTON -->
+                <a href="#" class="text-white text-lg tracking-wide font-light 
+                  border border-white px-10 py-4 rounded-[20px]
+                  hover:bg-white hover:text-black transition">
+                    DOWNLOAD <br> OUR BROCHURE
+                </a>
+
+            </div>
+        </div>
+    </section>
+    <section class="py-20 mt-40">
+        <h2 class="text-blue-500 text-4xl text-center">THE ATLAS COLLECTION</h2>
+        <div class="max-w-[1800px] mx-auto mt-10 relative">
+
+            <div class="swiper facilitySwiper">
+                <div class="swiper-wrapper">
+
+                    <!-- CARD TEMPLATE -->
+                    <!-- Repeat for all items -->
+
+                    <div class="swiper-slide flex justify-center">
+                        <div class="facility-card">
+                            <img src="https://atlas.tandtgroup.in/wp-content/uploads/2025/09/ampitheatre.png" alt="">
+                            <h3>Amphitheatre</h3>
+                            <p>An open-air stage for cultural evenings, community gatherings, and entertainment under
+                                the sky.</p>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide flex justify-center">
+                        <div class="facility-card">
+                            <img src="https://atlas.tandtgroup.in/wp-content/uploads/2025/09/Asset-68.png" alt="">
+                            <h3>Reflecting Pool</h3>
+                            <p>A serene water feature designed to add calmness and visual beauty to the landscape.</p>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide flex justify-center">
+                        <div class="facility-card">
+                            <img src="https://atlas.tandtgroup.in/wp-content/uploads/2025/09/cricket-ground-1.png"
+                                alt="">
+                            <h3>Cricket Net</h3>
+                            <p>A dedicated space for practice and play, where young and old can enjoy the sport
+                                together.</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide flex justify-center">
+                        <div class="facility-card">
+                            <img src="https://atlas.tandtgroup.in/wp-content/uploads/2025/09/cricket-ground-1.png"
+                                alt="">
+                            <h3>Yoga Court</h3>
+                            <p>A tranquil corner to embrace wellness, meditation, and daily fitness
+                                routines.</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide flex justify-center">
+                        <div class="facility-card">
+                            <img src="https://atlas.tandtgroup.in/wp-content/uploads/2025/09/cricket-ground-1.png"
+                                alt="">
+                            <h3>Kid's Play Area</h3>
+                            <p>Safe, engaging play zones that spark joy and creativity for the
+                                youngest residents.</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide flex justify-center">
+                        <div class="facility-card">
+                            <img src="https://atlas.tandtgroup.in/wp-content/uploads/2025/09/cricket-ground-1.png"
+                                alt="">
+                            <h3>Party Lawn</h3>
+                            <p>
+                                A landscaped expanse ideal for celebrations, gatherings, and festive
+                                occasions.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide flex justify-center">
+                        <div class="facility-card">
+                            <img src="https://atlas.tandtgroup.in/wp-content/uploads/2025/09/cricket-ground-1.png"
+                                alt="">
+                            <h3>Multipurpose Court</h3>
+                            <p>
+                                A versatile arena for outdoor sports and recreation, bringing
+                                activity to everyday living.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide flex justify-center">
+                        <div class="facility-card">
+                            <img src="https://atlas.tandtgroup.in/wp-content/uploads/2025/09/cricket-ground-1.png"
+                                alt="">
+                            <h3>Club</h3>
+                            <p>
+                                A hub of indoor leisure with spaces designed for games, fitness, and
+                                community bonding.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide flex justify-center">
+                        <div class="facility-card">
+                            <img src="https://atlas.tandtgroup.in/wp-content/uploads/2025/09/cricket-ground-1.png"
+                                alt="">
+                            <h3>Rooftop Kid's Pool</h3>
+                            <p>
+                                A safe splash pool where children can enjoy fun times under the sun.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide flex justify-center">
+                        <div class="facility-card">
+                            <img src="https://atlas.tandtgroup.in/wp-content/uploads/2025/09/cricket-ground-1.png"
+                                alt="">
+                            <h3>Skating Rink</h3>
+                            <p>
+                                Glide into fun with a dedicated skating rink for all ages.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <!-- Add all remaining cards here SAME WAY -->
+                </div>
+            </div>
+
+            <!-- Arrows -->
+            <div class="swiper-button-prev !left-10"></div>
+            <div class="swiper-button-next !right-10"></div>
+
+        </div>
+    </section>
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <h2 class="text-4xl text-blue-600 font-bold text-center mb-14 tracking-wide">DIGITAL AMENITIES</h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-10">
+
+                <!-- CARD TEMPLATE -->
+                <div class="group p-8 rounded-2xl transition-all duration-300 hover:-translate-y-3">
+                    <div class="w-20 h-20 flex items-center justify-center mx-auto mb-5 transition-all duration-300 
+                            group-hover:scale-110 group-hover:text-blue-700">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor"
+                            class="w-20 h-20 text-blue-600 transition-all duration-300 group-hover:text-blue-700">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M16.5 10.5V7.5a4.5 4.5 0 10-9 0v3m-.75 0h10.5A1.75 1.75 0 0119 12.25v7.5A1.75 1.75 0 0117.25 21.5H6.75A1.75 1.75 0 015 19.75v-7.5A1.75 1.75 0 016.75 10.5z" />
+                        </svg>
+                    </div>
+                    <h2
+                        class="text-xl font-semibold text-center mb-2 transition-all duration-300 group-hover:text-blue-700">
+                        SMART DOOR LOCKS
+                    </h2>
+                </div>
+
+                <!-- COPY SAME FOR OTHER CARDS -->
+                <div class="group p-8 rounded-2xl transition-all duration-300 hover:-translate-y-3">
+                    <div
+                        class="w-20 h-20 flex items-center justify-center mx-auto mb-5 transition-all duration-300 group-hover:scale-110">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor"
+                            class="w-20 h-20 text-blue-600 transition-all duration-300 group-hover:text-blue-700">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.5 20.25a7.5 7.5 0 0115 0M18.75 9v3m0 0h3m-3 0h-3" />
+                        </svg>
+                    </div>
+                    <h2
+                        class="text-xl font-semibold text-center mb-2 transition-all duration-300 group-hover:text-blue-700">
+                        DIGITAL VISITOR
+                    </h2>
+                </div>
+
+                <div class="group p-8 rounded-2xl transition-all duration-300 hover:-translate-y-3">
+                    <div
+                        class="w-20 h-20 flex items-center justify-center mx-auto mb-5 transition-all duration-300 group-hover:scale-110">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor"
+                            class="w-20 h-20 text-blue-600 transition-all duration-300 group-hover:text-blue-700">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M12 3v2.25M6.364 6.364l1.591 1.591m-3.955 2.795H6.25m11.5 0h2.25m-3.955-2.795l1.591-1.591M12 18.75V21m-4.243-4.243l1.591-1.591m5.303 1.591l1.591 1.591M9 14.25a3 3 0 116 0 3 3 0 01-6 0z" />
+                        </svg>
+                    </div>
+                    <h2
+                        class="text-xl font-semibold text-center mb-2 transition-all duration-300 group-hover:text-blue-700">
+                        SMART LIGHTING CONTROLS
+                    </h2>
+                </div>
+
+                <div class="group p-8 rounded-2xl transition-all duration-300 hover:-translate-y-3">
+                    <div
+                        class="w-20 h-20 flex items-center justify-center mx-auto mb-5 transition-all duration-300 group-hover:scale-110">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor"
+                            class="w-20 h-20 text-blue-600 transition-all duration-300 group-hover:text-blue-700">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M3 10.5h18M5.25 10.5V6.75a3.75 3.75 0 117.5 0V10.5m-4 6v3m9.5-3v3M4.5 10.5h15a1.5 1.5 0 011.5 1.5v5.25a1.5 1.5 0 01-1.5 1.5h-15a1.5 1.5 0 01-1.5-1.5V12a1.5 1.5 0 011.5-1.5z" />
+                        </svg>
+                    </div>
+                    <h2
+                        class="text-xl font-semibold text-center mb-2 transition-all duration-300 group-hover:text-blue-700">
+                        SMART BATHROOMS
+                    </h2>
+                </div>
+
+                <div class="group p-8 rounded-2xl transition-all duration-300 hover:-translate-y-3">
+                    <div
+                        class="w-20 h-20 flex items-center justify-center mx-auto mb-5 transition-all duration-300 group-hover:scale-110">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor"
+                            class="w-20 h-20 text-blue-600 transition-all duration-300 group-hover:text-blue-700">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M3 4.5h18M4.5 4.5v15M19.5 4.5v15M6.75 19.5l3-15m1.5 0l3 15m1.5-15l3 15" />
+                        </svg>
+                    </div>
+                    <h2
+                        class="text-xl font-semibold text-center mb-2 transition-all duration-300 group-hover:text-blue-700">
+                        AUTOMATED CURTAINS
+                    </h2>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <h2 class="text-4xl text-blue-600 font-bold text-center mb-14 tracking-wide">
+                FLOOR PLANS
+            </h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 
+                     justify-center place-items-center">
+
+                <!-- CARD 1 -->
+                <div class="group p-4 rounded-2xl transition-all duration-300 hover:-translate-y-3">
+                    <div class="w-60 h-60 flex items-center justify-center bg-blue-300 
+                    mx-auto rounded-xl transition-all duration-300
+                    group-hover:scale-110 group-hover:text-blue-700">
+                        <h1 class="text-xl font-semibold">EDITION 1</h1>
+                    </div>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="group p-4 rounded-2xl transition-all duration-300 hover:-translate-y-3">
+                    <div class="w-60 h-60 flex items-center justify-center bg-blue-300 
+                    mx-auto rounded-xl transition-all duration-300
+                    group-hover:scale-110 group-hover:text-blue-700">
+                        <h1 class="text-xl font-semibold">EDITION 2</h1>
+                    </div>
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="group p-4 rounded-2xl transition-all duration-300 hover:-translate-y-3">
+                    <div class="w-60 h-60 flex items-center justify-center bg-blue-300 
+                    mx-auto rounded-xl transition-all duration-300
+                    group-hover:scale-110 group-hover:text-blue-700">
+                        <h1 class="text-xl font-semibold">EDITION 3</h1>
+                    </div>
+                </div>
+
+                <!-- CARD 4 -->
+                <div class="group p-4 rounded-2xl transition-all duration-300 hover:-translate-y-3">
+                    <div class="w-60 h-60 flex items-center justify-center bg-blue-300 
+                    mx-auto rounded-xl transition-all duration-300
+                    group-hover:scale-110 group-hover:text-blue-700">
+                        <h1 class="text-xl font-semibold">EDITION 4</h1>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="relative py-20">
+
+    <!-- BACKGROUND IMAGE -->
+    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style="background-image: url('img/reveal-image-1.png');">
+    </div>
+
+    <!-- DARK OVERLAY -->
+    <div class="absolute inset-0 bg-[#0a1a3a]/80"></div>
+
+    <!-- CONTENT -->
+    <div class="relative max-w-7xl mx-auto px-0 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+
+        <!-- LEFT: MAP -->
+        <div class="w-full h-[420px] shadow-xl">
+
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3104.1234!2d77.4312!3d28.6862!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cf117908a2fb9%3A0x123456789!2sT%26T%20Atlas!5e0!3m2!1sen!2sin!4v1700000000000"
+                class="w-full h-full" 
+                style="border:0; margin:0; padding:0; display:block;" 
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+
+        </div>
+
+        <!-- RIGHT: TEXT AREA -->
+        <div class="text-white md:pl-10">
+            <h2 class="text-3xl md:text-4xl font-semibold tracking-wide mb-10 leading-snug">
+                AT THE CROSSROADS <br> OF CONVENIENCE
+            </h2>
+
+            <div class="space-y-4 text-lg tracking-wide">
+
+                <div class="flex justify-between max-w-md">
+                    <span>DELHI–MEERUT RRTS</span>
+                    <span class="font-bold">2 MINS</span>
+                </div>
+
+                <div class="flex justify-between max-w-md">
+                    <span>HINDON RIVER METRO STATION</span>
+                    <span class="font-bold">5 MINS</span>
+                </div>
+
+                <div class="flex justify-between max-w-md">
+                    <span>DELHI–MEERUT EXPRESSWAY</span>
+                    <span class="font-bold">10 MINS</span>
+                </div>
+
+                <div class="flex justify-between max-w-md">
+                    <span>NOIDA SECTOR 62</span>
+                    <span class="font-bold">20 MINS</span>
+                </div>
+
+                <div class="flex justify-between max-w-md">
+                    <span>HINDON AIRPORT</span>
+                    <span class="font-bold">25 MINS</span>
+                </div>
+
+                <div class="flex justify-between max-w-md">
+                    <span>AKSHARDHAM TEMPLE</span>
+                    <span class="font-bold">30 MINS</span>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<footer class="w-full h-[80vh] py-20">
+
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-10">
+
+        <!-- LEFT SIDE CONTENT -->
+        <div class="text-[#1a2c55] leading-relaxed">
+
+            <p class="mb-6">
+                PROJECT IS FINANCED BY AND <br>
+                MORTGAGED TO <br>
+                ADITYA BIRLA HOUSING FINANCE LTD. <br>
+                NOC from Aditya Birla Housing Finance Ltd. will be <br>
+                required before entering into any <br>
+                arrangement/agreement for sale of any unit/flat in <br>
+                the project.
+            </p>
+
+            <div class="space-y-2">
+                <p><strong>Rera No.: </strong> UPRERAPRJ900831</p>
+                <p><strong>Rera Website: </strong> UP-RERA.IN/PROJECTS</p>
+                <p><strong>Launch Date: </strong> 8th Aug ’25</p>
+                <p><strong>Collection Account No.: </strong> 7217050000516</p>
+            </div>
+
+            <!-- LOGO + QR CODE -->
+            <div class="flex items-center gap-8 mt-6">
+                <img src="img/logo-1.png" class="h-9" alt="Atlas Logo">
+            </div>
+        </div>
+
+        <!-- RIGHT SIDE CONTENT -->
+        <div class="flex flex-col justify-between text-[#1a2c55]">
+
+            <!-- ADITYA BIRLA LOGO -->
+            <div class="flex justify-end mb-10">
+                <img src="img/logo.png" class="h-20" alt="Aditya Birla Capital">
+            </div>
+
+            <div class="flex flex-col">
+                <div class="text-right leading-relaxed">
+                <p class="font-semibold mb-1">Bank Details:</p>
+                <p>ICICI Bank, Hall No. 3, Plot 1&2, Chander Nagar,</p>
+                <p>Surya Nagar, Ghaziabad, 201011, Uttar Pradesh</p>
+                <p>ICIC0007217</p>
+            </div>
+            <div>
+                <img src="img/qrcode.png" class="h-24" alt="QR Code">
+            </div>
+            </div>
+
+            <!-- T&T LOGO (BOTTOM RIGHT) -->
+            <div class="flex justify-end">
+                <img src="img/logo.png" class="h-14 bottom-10" alt="T&T logo">
+            </div>
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
